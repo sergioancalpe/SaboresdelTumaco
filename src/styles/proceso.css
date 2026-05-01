@@ -1,0 +1,43 @@
+.proceso-section {
+  background: var(--dark);
+  padding: 96px 24px;
+}
+
+.proceso-section .section-tag  { color: #F08060; }
+.proceso-section .section-title { color: #FFF; }
+.proceso-section .section-title em { color: #F08060; font-style: italic; }
+.proceso-section .section-sub  { color: rgba(255, 255, 255, 0.65); }
+
+.proceso-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 56px;
+}
+
+.proceso-step {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+  padding: 28px 24px;
+  transition: background .2s;
+}
+
+.proceso-step:hover { background: rgba(255, 255, 255, 0.08); }
+
+.paso-n {
+  font-family: var(--serif);
+  font-size: 48px;
+  color: #F08060;
+  line-height: 1;
+  margin-bottom: 12px;
+  opacity: .7;
+}
+
+.paso-icon  { font-size: 28px; margin-bottom: 10px; }
+.paso-titulo { font-family: var(--serif); font-size: 20px; color: #FFF; margin-bottom: 6px; }
+.paso-desc   { font-size: 13px; color: rgba(255, 255, 255, 0.65); line-height: 1.6; }
+
+@media (max-width: 768px) {
+  .proceso-section { padding: 72px 20px; }
+}

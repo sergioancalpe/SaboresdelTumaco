@@ -1,0 +1,49 @@
+*,*::before,*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --serif: "Instrument Serif", serif;
+  --display: "Bebas Neue", sans-serif;
+  --elegant: "Cormorant Garamond", serif;
+  --sans: "Inter", sans-serif;
+
+  --bg: #F3F4ED;
+  --dark: #08141A;
+  --coral: #C94E1F;
+  --sand: #DEB96A;
+
+  --abyss: #010508;
+  --biolum: #00E5FF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--dark);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+::selection {
+  background: var(--coral);
+  color: white;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--coral); border-radius: 99px; }
+
+section { padding: 96px 24px; }
+.container { max-width: 1000px; margin: 0 auto; }
+
+@media (max-width: 768px) {
+  section { padding: 72px 20px; }
+}
